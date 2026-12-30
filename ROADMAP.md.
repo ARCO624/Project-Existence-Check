@@ -1,43 +1,39 @@
-Project Existence Check — Roadmap
+Roadmap
 
-This roadmap tracks the development and research goals of Project Existence Check.
+1. Research
 
-Phase 1 — Foundation
-
-- [x] Create GitHub repository.
-- [x] Create project README.
-- [x] Create initial research log.
-- [ ] Establish project scope.
-- [ ] Document the development environment.
-
-Phase 2 — Bluetooth Research
-
+- [x] Set up the GitHub repository.
 - [x] Investigate Bluetooth device discovery.
-- [x] Discover available Bluetooth services.
-- [ ] Understand Bluetooth service UUIDs.
-- [ ] Investigate supported Bluetooth communication methods.
-- [ ] Document permission limitations.
+- [x] Discover Bluetooth services.
+- [ ] Understand USB communication with Android.
+- [ ] Understand Bluetooth HID.
 
-Phase 3 — Development
+2. Windows side
 
-- [ ] Establish the C++ project structure.
-- [ ] Implement reliable Bluetooth device discovery.
-- [ ] Add structured error reporting.
-- [ ] Test supported functionality.
+- [x] Set up a C++ development environment.
+- [x] Create the initial C++ project.
+- [ ] Read PS3 controller inputs.
+- [ ] Handle controller input data.
 
-Phase 4 — Documentation
+3. Communication
 
-- [ ] Document experiments.
-- [ ] Publish technical findings.
-- [ ] Document known limitations.
-- [ ] Prepare installation instructions.
+- [ ] Explore USB communication.
+- [ ] Explore Bluetooth communication.
+- [ ] Find a way to transmit controller inputs.
+- [ ] Test communication reliability.
 
-Phase 5 — Release
+4. Android side
 
-- [ ] Prepare the first stable release.
-- [ ] Publish usage instructions.
-- [ ] Invite community contributions.
+- [ ] Investigate Android HID support.
+- [ ] Receive controller inputs.
+- [ ] Test compatibility with games.
+
+5. Final goal
+
+- [ ] Get the PS3 controller working with Android through the laptop.
+- [ ] Document the complete process.
+- [ ] Publish a working version.
 
 ---
 
-This roadmap is a living document and may change as research progresses.
+This roadmap will change as we learn more.
