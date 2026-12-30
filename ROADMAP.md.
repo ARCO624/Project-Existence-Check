@@ -1,0 +1,43 @@
+Project Existence Check — Roadmap
+
+This roadmap tracks the development and research goals of Project Existence Check.
+
+Phase 1 — Foundation
+
+- [x] Create GitHub repository.
+- [x] Create project README.
+- [x] Create initial research log.
+- [ ] Establish project scope.
+- [ ] Document the development environment.
+
+Phase 2 — Bluetooth Research
+
+- [x] Investigate Bluetooth device discovery.
+- [x] Discover available Bluetooth services.
+- [ ] Understand Bluetooth service UUIDs.
+- [ ] Investigate supported Bluetooth communication methods.
+- [ ] Document permission limitations.
+
+Phase 3 — Development
+
+- [ ] Establish the C++ project structure.
+- [ ] Implement reliable Bluetooth device discovery.
+- [ ] Add structured error reporting.
+- [ ] Test supported functionality.
+
+Phase 4 — Documentation
+
+- [ ] Document experiments.
+- [ ] Publish technical findings.
+- [ ] Document known limitations.
+- [ ] Prepare installation instructions.
+
+Phase 5 — Release
+
+- [ ] Prepare the first stable release.
+- [ ] Publish usage instructions.
+- [ ] Invite community contributions.
+
+---
+
+This roadmap is a living document and may change as research progresses.
